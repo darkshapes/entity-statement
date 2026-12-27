@@ -1,8 +1,8 @@
 <div align="right"><sub>
 
 ```
-raw design assets and organization resources                                                        _______project_____________________logo_name
-typography / iconography / branding / culture                                                          singularity                       anomaly
+raw design assets and organization resources                                    _______project_____________________logo_name
+typography / iconography / branding / culture                                      singularity                       anomaly
 darkshapes                        neuron
 shadowbox     graf / boxed / block text
 nnll                      jewelbox

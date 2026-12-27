@@ -4,7 +4,8 @@
 raw design assets and organization resources                                ＿＿＿＿project＿＿＿＿＿＿＿＿＿＿＿＿＿logo_name
 typography / iconography / branding / culture                                  singularity                       anomaly
 darkshapes                        neuron
-shadowbox     graf / boxed / block text
+shadowbox            boxed / block text
+sdbx                          graf
 nnll                      jewelbox
 zodiac           kitâb sirr al-asrâr
 mir                          seal
